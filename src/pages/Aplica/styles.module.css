@@ -1,0 +1,400 @@
+.aplicaPage {
+  background-image: url("../../assets/images/backgroundVideoContainer.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 6rem 0;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+}
+
+.aplicaContainer {
+  width: 100%;
+  max-width: 800px;
+  padding: 0 2rem;
+}
+
+.pageTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 3rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.aplicaForm {
+  background: transparent;
+  padding: 0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.infoIcon {
+  color: #666;
+  cursor: help;
+  font-size: 14px;
+  margin-left: 0.25rem;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.infoIcon:hover {
+  color: var(--primary-color);
+}
+
+.input {
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  transition: border-color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 2px 12px rgba(196, 216, 47, 0.2);
+}
+
+.select {
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 2px 12px rgba(196, 216, 47, 0.2);
+}
+
+.textarea {
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  resize: vertical;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 2px 12px rgba(196, 216, 47, 0.2);
+}
+
+/* File Section */
+.fileSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.uploadSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.uploadArea {
+  border: 2px dashed #e0e0e0;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  position: relative;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(5px);
+}
+
+.fileInput {
+  display: none;
+}
+
+.uploadButton {
+  background: var(--secondary-color);
+  color: #333333;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.uploadButton svg {
+  color: #333333 !important;
+  font-size: 1.5rem !important;
+  display: block !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.uploadButton:hover {
+  background: var(--secondary-color);
+  transform: scale(1.1);
+}
+
+.uploadButton:hover svg {
+  color: #333333;
+}
+
+.filePreview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filePreview > div:first-child {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fileItem {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fileIcon {
+  font-size: 2.5rem;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fileRemoveButton {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fileRemoveButton svg {
+  color: white;
+  font-size: 10px;
+}
+
+.fileRemoveButton:hover {
+  background: #ff5252;
+  transform: scale(1.1);
+}
+
+.fileRemoveButton:hover svg {
+  color: white;
+}
+
+.fileNumbers {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fileNumbers span {
+  color: #666;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  max-width: 80px;
+  word-break: break-word;
+  cursor: help;
+}
+
+/* Video Section */
+.videoSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.videoInputGroup {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.videoInputGroup .input {
+  flex: 1;
+}
+
+.iconGroup {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.addIcon {
+  color: var(--primary-color);
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.addIcon:hover {
+  color: var(--secondary-color);
+  transform: scale(1.1);
+  background: rgba(196, 216, 47, 0.1);
+}
+
+.removeIcon {
+  color: #ff6b6b;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.removeIcon:hover {
+  color: #ff5252;
+  transform: scale(1.1);
+  background: rgba(255, 107, 107, 0.1);
+}
+
+/* Bottom Section */
+.bottomSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.submitButton {
+  background: #000000;
+  color: var(--secondary-color);
+  border: none;
+  /* padding: 1.25rem 3rem; */
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 2.5rem;
+  display: block;
+}
+
+.submitButton:hover {
+  background: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .aplicaPage {
+    padding: 8rem 1rem 1rem 1rem;
+  }
+
+  .aplicaContainer {
+    padding: 0 1rem;
+  }
+
+  .pageTitle {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .fileSection {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .bottomSection {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .aplicaPage {
+    padding: 7rem 1rem 1rem 1rem;
+  }
+
+  .pageTitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .formGrid {
+    gap: 1rem;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    padding: 0.75rem;
+  }
+
+  .submitButton {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  .bottomSection {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

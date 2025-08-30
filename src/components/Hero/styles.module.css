@@ -1,0 +1,210 @@
+.hero {
+  background: url("../../assets/images/hero.png") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  max-width: 900px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.hero h1 > span {
+  color: var(--primary-color);
+  display: inline-block;
+}
+
+.hero h2 {
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  line-height: 1.4;
+  font-weight: 400;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+  color: var(--text-paragraph);
+}
+
+.btnContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 600px;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btnContainer button {
+  min-width: 250px;
+  height: 55px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0 2rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btnContainer button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btnBlack {
+  background: #000000;
+  color: #dff096;
+}
+
+.btnBlack:hover {
+  background: #1a1a1a;
+  color: #e8f5a3;
+}
+
+.btnSecond {
+  color: #000000;
+  background: #dff096;
+}
+
+.btnSecond:hover {
+  background: #e8f5a3;
+  color: #1a1a1a;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .hero {
+    background-attachment: scroll;
+    padding: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+    margin-bottom: 1.2rem;
+  }
+
+  .hero h2 {
+    font-size: clamp(1rem, 2.2vw, 1.3rem);
+    max-width: 600px;
+    margin-bottom: 2rem;
+  }
+
+  .btnContainer {
+    gap: 1.2rem;
+    max-width: 500px;
+  }
+
+  .btnContainer button {
+    min-width: 220px;
+    height: 50px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 90vh;
+    padding: 1rem;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    margin-bottom: 1rem;
+    line-height: 1.1;
+  }
+
+  .hero h2 {
+    font-size: clamp(0.95rem, 3vw, 1.2rem);
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+  }
+
+  .btnContainer {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 1.5rem;
+  }
+
+  .btnContainer button {
+    width: 100%;
+    min-width: 280px;
+    height: 50px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .hero {
+    min-height: 85vh;
+    padding: 0.75rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+    margin-bottom: 0.8rem;
+  }
+
+  .hero h2 {
+    font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+    margin-bottom: 1.2rem;
+    padding: 0 0.25rem;
+  }
+
+  .btnContainer {
+    max-width: 280px;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+  }
+
+  .btnContainer button {
+    min-width: 260px;
+    height: 48px;
+    font-size: 0.85rem;
+    padding: 0 1.5rem;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 360px) {
+  .hero {
+    padding: 0.5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.6rem, 8vw, 2.2rem);
+  }
+
+  .hero h2 {
+    font-size: clamp(0.85rem, 4vw, 1rem);
+  }
+
+  .btnContainer {
+    max-width: 240px;
+  }
+
+  .btnContainer button {
+    min-width: 240px;
+    height: 45px;
+    font-size: 0.8rem;
+  }
+}

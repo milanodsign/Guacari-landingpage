@@ -1,0 +1,187 @@
+.innovationFocus {
+  padding: 6rem 0;
+  background-color: var(--background-color);
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 4rem 0;
+  line-height: 1.2;
+}
+
+.industriesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  grid-template-areas:
+    "fintech ia-big-data edtech"
+    "agrotech healthtech energias";
+}
+
+.industryCard {
+  background-color: var(--secondary-color);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.industryCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.iconContainer {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.industryTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: var(--text-paragraph);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Layout simétrico: 2 tarjetas por columna */
+.industriesGrid .industryCard:nth-child(1) {
+  /* Fintech - columna 1, fila 1 */
+  grid-area: fintech;
+  height: 150px;
+}
+
+.industriesGrid .industryCard:nth-child(2) {
+  /* IA y Big Data - columna 2, fila 1 (más alto) */
+  grid-area: ia-big-data;
+  height: 180px;
+}
+
+.industriesGrid .industryCard:nth-child(3) {
+  /* EdTech - columna 3, fila 1 */
+  grid-area: edtech;
+  height: 150px;
+}
+
+.industriesGrid .industryCard:nth-child(4) {
+  /* Agrotech - columna 1, fila 2 */
+  grid-area: agrotech;
+  height: 170px;
+}
+
+.industriesGrid .industryCard:nth-child(5) {
+  /* HealthTech - columna 2, fila 2 (más bajo) */
+  grid-area: healthtech;
+  height: 140px;
+}
+
+.industriesGrid .industryCard:nth-child(6) {
+  /* Energías limpias - columna 3, fila 2 */
+  grid-area: energias;
+  height: 170px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .innovationFocus {
+    padding: 4rem 0;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .industriesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "fintech ia-big-data"
+      "edtech agrotech"
+      "healthtech energias";
+    gap: 1.5rem;
+  }
+
+  .industryCard {
+    padding: 1.5rem 1rem;
+  }
+
+  /* Normalizar alturas en tablet */
+  .industriesGrid .industryCard:nth-child(1),
+  .industriesGrid .industryCard:nth-child(2),
+  .industriesGrid .industryCard:nth-child(3),
+  .industriesGrid .industryCard:nth-child(4),
+  .industriesGrid .industryCard:nth-child(5),
+  .industriesGrid .industryCard:nth-child(6) {
+    height: 140px;
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .industryTitle {
+    font-size: 1.1rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .industriesGrid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "fintech"
+      "ia-big-data"
+      "edtech"
+      "agrotech"
+      "healthtech"
+      "energias";
+    gap: 1.5rem;
+  }
+
+  .industryCard {
+    padding: 1.5rem 1rem;
+    height: 130px !important;
+  }
+}

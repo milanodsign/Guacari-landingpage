@@ -1,0 +1,15 @@
+.testContainer {
+  padding: 2rem;
+  background-color: yellow;
+  border: 2px solid red;
+}
+
+.testTitle {
+  color: blue;
+  font-size: 2rem;
+}
+
+.testText {
+  color: red;
+  font-size: 1.2rem;
+}

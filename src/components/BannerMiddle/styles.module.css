@@ -1,0 +1,131 @@
+.bannerMiddle {
+  background-color: #000000;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100vw;
+  box-sizing: border-box;
+  min-height: 200px;
+  gap: 1rem;
+  overflow-x: hidden;
+}
+
+.bannerMiddle h2 {
+  color: var(--background-color);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+  line-height: 1.3;
+  max-width: 900px;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+.bannerMiddle h4 {
+  color: var(--primary-color);
+  font-size: clamp(1.1rem, 3vw, 1.8rem);
+  font-weight: 400;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+  max-width: 700px;
+  word-wrap: break-word;
+  opacity: 0.95;
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+  .bannerMiddle {
+    padding: 5rem 3rem;
+    min-height: 250px;
+  }
+
+  .bannerMiddle h2 {
+    font-size: 2.5rem;
+  }
+
+  .bannerMiddle h4 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .bannerMiddle {
+    padding: 3.5rem 2rem;
+    min-height: 180px;
+    gap: 0.8rem;
+  }
+
+  .bannerMiddle h2 {
+    font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+    line-height: 1.2;
+  }
+
+  .bannerMiddle h4 {
+    font-size: clamp(1rem, 2.8vw, 1.6rem);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .bannerMiddle {
+    padding: 3rem 1.5rem;
+    min-height: 160px;
+    gap: 0.75rem;
+  }
+
+  .bannerMiddle h2 {
+    font-size: clamp(1.3rem, 4.5vw, 2rem);
+    line-height: 1.25;
+    max-width: 100%;
+  }
+
+  .bannerMiddle h4 {
+    font-size: clamp(0.95rem, 3.5vw, 1.4rem);
+    line-height: 1.3;
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .bannerMiddle {
+    padding: 2.5rem 1rem;
+    min-height: 140px;
+    gap: 0.6rem;
+  }
+
+  .bannerMiddle h2 {
+    font-size: clamp(1.2rem, 5vw, 1.8rem);
+    line-height: 1.2;
+  }
+
+  .bannerMiddle h4 {
+    font-size: clamp(0.9rem, 4vw, 1.3rem);
+    line-height: 1.25;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 360px) {
+  .bannerMiddle {
+    padding: 2rem 0.75rem;
+    min-height: 120px;
+    gap: 0.5rem;
+  }
+
+  .bannerMiddle h2 {
+    font-size: clamp(1.1rem, 5.5vw, 1.6rem);
+    line-height: 1.15;
+  }
+
+  .bannerMiddle h4 {
+    font-size: clamp(0.85rem, 4.5vw, 1.2rem);
+    line-height: 1.2;
+  }
+}

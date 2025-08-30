@@ -1,0 +1,195 @@
+.eventCountdown {
+  background-color: #ffffff;
+  padding: 6rem 0;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  justify-content: space-between;
+}
+
+.textSection {
+  flex: 1;
+}
+
+.title {
+  font-size: 4.5rem;
+  font-weight: 400;
+  color: var(--primary-color);
+  margin: 0 0 1rem 0;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #000000;
+  margin: 0;
+  font-weight: 500;
+}
+
+.eventSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.eventCard {
+  max-width: 400px;
+  width: 100%;
+}
+
+.eventHeader {
+  background-color: var(--secondary-color);
+  border-radius: 15px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.eventName {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.eventDate {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-paragraph);
+}
+
+.countdownSection {
+  text-align: center;
+}
+
+.countdownLabel {
+  font-size: 1rem;
+  color: var(--text-paragraph);
+  margin: 0 0 1.5rem 0;
+}
+
+.countdown {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.timeUnit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.timeNumber {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.timeLabel {
+  font-size: 0.9rem;
+  color: var(--text-paragraph);
+  font-weight: 500;
+}
+
+.ticketInfo {
+  font-size: 0.9rem;
+  color: var(--text-paragraph);
+  margin: 0 0 2rem 0;
+  line-height: 1.4;
+}
+
+.assistButton {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.assistButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 255, 136, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .eventCountdown {
+    padding: 4rem 0;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 3rem;
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+  }
+
+  .eventCard {
+    max-width: 100%;
+    padding: 1.5rem;
+  }
+
+  .countdown {
+    gap: 0.5rem;
+  }
+
+  .timeNumber {
+    font-size: 2.5rem;
+  }
+
+  .timeLabel {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .eventCard {
+    padding: 1rem;
+  }
+
+  .timeNumber {
+    font-size: 2rem;
+  }
+
+  .countdown {
+    gap: 0.25rem;
+  }
+}
